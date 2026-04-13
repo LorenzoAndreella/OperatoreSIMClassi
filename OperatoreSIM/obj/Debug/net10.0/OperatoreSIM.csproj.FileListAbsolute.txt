@@ -1,0 +1,14 @@
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\bin\Debug\net10.0\OperatoreSIM.exe
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\bin\Debug\net10.0\OperatoreSIM.deps.json
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\bin\Debug\net10.0\OperatoreSIM.runtimeconfig.json
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\bin\Debug\net10.0\OperatoreSIM.dll
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\bin\Debug\net10.0\OperatoreSIM.pdb
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.AssemblyInfoInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.AssemblyInfo.cs
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.csproj.CoreCompileInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.dll
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\refint\OperatoreSIM.dll
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.pdb
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\OperatoreSIM.genruntimeconfig.cache
+C:\Users\lorenzo\Desktop\c sharp\OperatoreSIM\OperatoreSIM\obj\Debug\net10.0\ref\OperatoreSIM.dll
